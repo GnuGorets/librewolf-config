@@ -78,6 +78,7 @@ user_pref("browser.urlbar.dnsResolveSingleWordsAfterSearch", 0);
 user_pref("browser.display.use_document_fonts", 1);
 user_pref("ui.key.menuAccessKey", 0);
 user_pref("ui.key.menuAccessKeyFocuses", false);
+user_pref("browser.tabs.inTitlebar", 0);
 
 user_pref("ImportEnterpriseRoots", true);
 user_pref("accessibility.typeaheadfind.flashBar", 0);

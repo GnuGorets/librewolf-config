@@ -76,7 +76,7 @@ toolbar .toolbarbutton-1:not([disabled="true"], [checked], [open], :active)>.too
   margin-left: 0px !important;
   border-top: 0px !important;
   margin-top: 0px;
-  padding-left: 35px !important
+  padding-left: 0px !important
 }
 
 #titlebar {
